@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 074c5dfc03788184d8ccfa98415dbced, type: 3}
+  m_Name: NfcTagMap
+  m_EditorClassIdentifier: 
+  entries:
+  - tagId: FAKE1
+    displayName: Vorm1
+    prefab: {fileID: 1326933242233575312, guid: b40f7dcfcdbc938429c8bea318824634, type: 3}
+  - tagId: FAKE2
+    displayName: Vorm2
+    prefab: {fileID: 5834598716272137818, guid: 361399c2978ca034e919def63b3877e5, type: 3}
+  - tagId: FAKE3
+    displayName: Vorm3
+    prefab: {fileID: 7460036482005096430, guid: 064b8c8e88b08ea4e8effeb5d10d1054, type: 3}
+  - tagId: FAKE4
+    displayName: Vorm4
+    prefab: {fileID: 5642075966069868628, guid: 6b6a3ca617db9b8439b10024a336fea8, type: 3}
+  - tagId: FAKE5
+    displayName: Vorm5
+    prefab: {fileID: 8793068016423426597, guid: f54b37dd6fa41474d831fc9fd61f9877, type: 3}
+  - tagId: FAKE6
+    displayName: Vorm6
+    prefab: {fileID: 217587194163464524, guid: a34f72c0c679cdf40beda013bba29fc2, type: 3}
+  - tagId: FAKE7
+    displayName: Vorm7
+    prefab: {fileID: 5760850156543033258, guid: c96dcd694beaa7142940beab43dac1cb, type: 3}
+  - tagId: FAKE8
+    displayName: Vorm8
+    prefab: {fileID: 2055223225998746511, guid: eed055b92c80ccd4da3f41a4b2f52ce2, type: 3}
+  - tagId: FAKE9
+    displayName: Vorm9
+    prefab: {fileID: 5656172004571617845, guid: e082a894a2d35fd42868cc0e26b46bea, type: 3}
